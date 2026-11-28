@@ -110,6 +110,7 @@ namespace TowerMergeTD.Game.UI
 
         private void OnClicked()
         {
+            Debug.Log($"OnClicked canInteract: {_canInteract}");
             if(_canInteract == false) return;
             if(_towerSellView.IsMouseOver) return;
             if(_towersListView.IsMouseOver) return;
@@ -120,11 +121,13 @@ namespace TowerMergeTD.Game.UI
             
             if (_mapCoordinator.HasTowerInCell(mouseWorldPosition, out TowerObject towerObject))
             {
+                Debug.Log($"HasTowerInCell");
                 _currentClickedTower = towerObject;
                 TowerClickedState(cellCenterPosition);
             }
             else if (_mapCoordinator.CanPlaceTower(mouseWorldPosition))
             {
+                Debug.Log($"CanPlaceTower");
                 MapClickedState(cellCenterPosition);
             }
             else

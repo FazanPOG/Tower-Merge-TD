@@ -1,8 +1,8 @@
 ﻿using System.Collections;
-using Agava.YandexGames;
+//using Argava.YandexGames;
 using TowerMergeTD.Utils;
 using UnityEngine;
-using YG;
+//using YG;
 
 namespace TowerMergeTD.API
 {
@@ -18,7 +18,7 @@ namespace TowerMergeTD.API
 
         public void GameLoadingAndReady()
         {
-            YandexGame.GameReadyAPI();
+            //YandexGame.GameReadyAPI();
         }
 
         public void GameplayStart()
@@ -41,7 +41,8 @@ namespace TowerMergeTD.API
 
         private IEnumerator WaitAPILoad()
         {
-            yield return new WaitUntil(() => YandexGame.SDKEnabled);
+            //yield return new WaitUntil(() => YandexGame.SDKEnabled);
+            yield return null;
             IsReady = true;
         }
     }

@@ -70,3 +70,16 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Firebase: project keys and desktop-only native binaries (>100 MB) stay local
+google-services.json
+google-services.json.meta
+google-services-desktop.json
+google-services-desktop.json.meta
+/[Aa]ssets/Plugins/Android/FirebaseApp.androidlib/res/values/google-services.xml
+/[Aa]ssets/Plugins/Android/FirebaseApp.androidlib/res/values/google-services.xml.meta
+/[Aa]ssets/Firebase/Plugins/x86_64/
+/[Aa]ssets/Firebase/Plugins/x86_64.meta
+# EDM4U generated local Maven repo
+/[Aa]ssets/GeneratedLocalRepo/
+/[Aa]ssets/GeneratedLocalRepo.meta

@@ -52,7 +52,7 @@ namespace TowerMergeTD.Game.UI
 
         public void SetActiveHandImage(bool activeState)
         {
-            //_hand.gameObject.SetActive(activeState);
+            _hand.gameObject.SetActive(activeState);
         }
 
         public void UpdateHandImagePosition(Vector2 worldPosition)

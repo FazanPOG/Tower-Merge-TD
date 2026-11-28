@@ -26,6 +26,7 @@ MonoBehaviour:
     - d49088911968c0942b429b159cba4e06
     - 7f82eab8a3a43934f90623bf74a51446
     - 32dd13bf92dfba146816ae17c9bc9d14
+    - 9c3a4a53f160bca4ab511c52a96b592f
     values:
     - colorIndex: 0
       iconNameOrGuid: SceneAsset Icon
@@ -51,3 +52,5 @@ MonoBehaviour:
       iconNameOrGuid: ScriptableObject Icon
     - colorIndex: 0
       iconNameOrGuid: AudioClip Icon
+    - colorIndex: 0
+      iconNameOrGuid: TextAsset Icon

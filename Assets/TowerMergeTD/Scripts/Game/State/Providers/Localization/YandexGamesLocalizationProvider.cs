@@ -2,7 +2,7 @@
 using R3;
 using TowerMergeTD.API;
 using TowerMergeTD.GameRoot;
-using YG;
+//using YG;
 
 namespace TowerMergeTD.Game.State
 {
@@ -18,12 +18,14 @@ namespace TowerMergeTD.Game.State
         public Observable<ILocalizationAsset> LoadLocalizationAsset()
         {
             ILocalizationAsset localizationAsset;
-            string currentLanguage;
+            string currentLanguage = String.Empty;
 
             if (_projectConfig.IsDevelopmentSettings)
                 currentLanguage = ConvertToISOFormatLanguage(_projectConfig.Language);
+            /*
             else
                 currentLanguage = YandexGame.EnvironmentData.language;
+                */
             
             switch (currentLanguage)
             {

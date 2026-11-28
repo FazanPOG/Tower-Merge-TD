@@ -144,7 +144,7 @@ namespace TowerMergeTD.GameRoot
             }
             IEnumerator loadLocalization()
             {
-                ILocalizationProvider provider = new YandexGamesLocalizationProvider(_projectConfig);
+                ILocalizationProvider provider = new EnglishStaticLocalizationProvider();
                 
                 bool isLocalizationLoaded = false;
                 provider.LoadLocalizationAsset().Subscribe(asset =>

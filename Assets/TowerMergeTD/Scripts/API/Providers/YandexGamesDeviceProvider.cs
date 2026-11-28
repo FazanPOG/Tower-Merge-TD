@@ -1,5 +1,5 @@
 ﻿using System;
-using YG;
+//using YG;
 
 namespace TowerMergeTD.API
 {
@@ -11,6 +11,7 @@ namespace TowerMergeTD.API
         
         public DeviceType GetCurrentDevice()
         {
+            /*
             string device = YandexGame.EnvironmentData.deviceType;
             
             if(string.IsNullOrEmpty(device))
@@ -29,6 +30,8 @@ namespace TowerMergeTD.API
             }
 
             throw new Exception($"Device does not support: {YandexGame.EnvironmentData.language}");
+            */
+            return  DeviceType.Desktop;
         }
     }
 }

@@ -2,7 +2,7 @@
 using System.Collections;
 using TowerMergeTD.Utils;
 using UnityEngine;
-using YG;
+//using YG;
 
 namespace TowerMergeTD.API
 {
@@ -26,8 +26,8 @@ namespace TowerMergeTD.API
             _isFullscreenAvailable = false;
             //_monoBehaviourWrapper.StartCoroutine(FullScreenAdCooldown());
             
-            YandexGame.RewardVideoEvent += RewardVideoEvent;
-            YandexGame.CloseFullAdEvent += OnFullscreenCloseInvoke;
+            //YandexGame.RewardVideoEvent += RewardVideoEvent;
+            //YandexGame.CloseFullAdEvent += OnFullscreenCloseInvoke;
         }
 
         private void RewardVideoEvent(int _)
@@ -43,7 +43,7 @@ namespace TowerMergeTD.API
 
         public void ShowFullscreen()
         {
-            YandexGame.FullscreenShow();
+            //YandexGame.FullscreenShow();
             _isFullscreenAvailable = false;
             //_monoBehaviourWrapper.StartCoroutine(FullScreenAdCooldown());
         }
@@ -51,7 +51,7 @@ namespace TowerMergeTD.API
         public void ShowRewarded(string rewardID)
         {
             _currentRewardID = rewardID;
-            YandexGame.RewVideoShow(0);
+            //YandexGame.RewVideoShow(0);
         }
 
         private IEnumerator FullScreenAdCooldown()

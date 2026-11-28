@@ -1,2 +1,0 @@
-Build path: D:/UnityGames/TowerMergeTD/Build 24
-Build number: 12

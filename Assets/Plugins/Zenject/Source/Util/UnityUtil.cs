@@ -25,30 +25,15 @@ namespace ModestTree.Util
             get { return AllScenes.Where(scene => scene.isLoaded); }
         }
 
-        public static bool IsAltKeyDown
-        {
-            get { return Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt); }
-        }
+        public static bool IsAltKeyDown => false;
 
-        public static bool IsControlKeyDown
-        {
-            get { return Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl); }
-        }
+        public static bool IsControlKeyDown => false;
 
-        public static bool IsShiftKeyDown
-        {
-            get { return Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift); }
-        }
+        public static bool IsShiftKeyDown => false;
 
-        public static bool WasShiftKeyJustPressed
-        {
-            get { return Input.GetKeyDown(KeyCode.LeftShift) || Input.GetKeyDown(KeyCode.RightShift); }
-        }
+        public static bool WasShiftKeyJustPressed => false;
 
-        public static bool WasAltKeyJustPressed
-        {
-            get { return Input.GetKeyDown(KeyCode.LeftAlt) || Input.GetKeyDown(KeyCode.RightAlt); }
-        }
+        public static bool WasAltKeyJustPressed => false;
 
         public static int GetDepthLevel(Transform transform)
         {
