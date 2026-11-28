@@ -83,3 +83,9 @@ google-services-desktop.json.meta
 # EDM4U generated local Maven repo
 /[Aa]ssets/GeneratedLocalRepo/
 /[Aa]ssets/GeneratedLocalRepo.meta
+
+# Claude Code project guide (local only)
+CLAUDE.md
+
+# Project documentation (local only, Obsidian vault)
+Docs/
